@@ -94,6 +94,9 @@ for seed in study_seeds:
     # add to total dictionary
     main_dict[seed] = seed_dict
 
+    print(f"Story {seed}: |V|={seed_graph.number_of_nodes()}, "
+                  f"|E|={seed_graph.number_of_edges()}")
+
 # safe dictionary to file
 output_file = '../network-data/higgs/cascades_dictionary.pkl'
 with open(output_file, 'wb') as f:

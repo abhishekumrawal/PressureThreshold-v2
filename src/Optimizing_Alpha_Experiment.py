@@ -144,14 +144,15 @@ def generate_all_heatmaps(log_folder):
     plt.savefig('Comprehensive_Topology_Heatmaps.png', dpi=300)
     print("Heatmaps saved to Comprehensive_Topology_Heatmaps.png")
 
-# run full experiment for range of alphas
-input_file = '../network-data/higgs/cascades_dictionary.pkl'
-alpha_range = [0,0.05,0.1,0.15,0.2,0.25,0.3,0.35,0.4,0.45,.5,.55,.6,.65,.7,.75,.8,.85,.9,.95,1]
-alpha_range += [1.05,1.1,1.15,1.2,1.25,1.3,1.35,1.4,1.45,1.5]
-alpha_range += [1.55,1.6,1.65,1.7,1.75,1.8,1.85,1.9,1.95,2]
-for a in alpha_range:
-    print(f"Testing Alpha: {a}")
-    run_full_experiment(a, input_file)
+if __name__ == "__main__":
+    # run full experiment for range of alphas
+    input_file = '../network-data/higgs/cascades_dictionary.pkl'
+    alpha_range = [0,0.05,0.1,0.15,0.2,0.25,0.3,0.35,0.4,0.45,.5,.55,.6,.65,.7,.75,.8,.85,.9,.95,1]
+    alpha_range += [1.05,1.1,1.15,1.2,1.25,1.3,1.35,1.4,1.45,1.5]
+    alpha_range += [1.55,1.6,1.65,1.7,1.75,1.8,1.85,1.9,1.95,2]
+    for a in alpha_range:
+        print(f"Testing Alpha: {a}")
+        run_full_experiment(a, input_file)
 
-# export data to heatmap
-generate_all_heatmaps('Experiments-Data-Logs')
+    # export data to heatmap
+    generate_all_heatmaps('Experiments-Data-Logs')

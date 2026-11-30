@@ -5,6 +5,11 @@ import sys
 import pickle
 import matplotlib.pyplot as plt
 
+"""
+This file creates a random graph and evaluates if it contains an example of non-submodularity
+under the PT model. If it does, it outputs the graphs and metadata. 
+"""
+
 grandparent = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.append(grandparent)
 from CyNetDiff.src.cynetdiff.utils import networkx_to_pt_model
@@ -138,7 +143,7 @@ if gain_2 > gain_1 >= 0:
     for i in range(len(run_4_count)):
         output(G, T + c, run_4[i], "T_c", i)
 else:
-    output(G, [], [], "Non-Submodular", 0)
+    output(G, [], [], "Submodular", 0)
 
 # save results to a pickle file for later analysis
 results = {
