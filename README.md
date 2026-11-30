@@ -17,7 +17,9 @@ This project is organized around the following capabilities:
 ## Repository Structure
 
 - `src/`
+  - `Create_NonCumulative_Graph.py`
   - `Create_Subgraphs.py`
+  - `Generate_Digg_Cascade_Dictionaries.py`
   - `Generate_Higgs_Cascade_Dictionaries.py`
   - `Load_Full_Graph.py`
   - `Optimizing_Alpha_Experiment.py`
@@ -88,6 +90,16 @@ You can download the Higgs graphs online from the SNAP dataset (https://snap.sta
 If your dataset location differs, update the `input_file` path inside each file before running.
 
 Note: You will first need to run `Generate_Higgs_Cascade_Dictionaries.py` to generate the pickle file with the dictionary of subgraphs before running any files related to simulating on the Higgs network.
+
+### Digg dataset setup
+
+You can download the Digg graphs online from Figshare (https://figshare.com/articles/dataset/Digg_2009_social_news_votes_and_graph/2062467). The code is currently set up with the dataset here:
+
+- `..\network-data\digg`
+
+If your dataset location differs, update the `input_file` path inside each file before running.
+
+Note: You will first need to run `Generate_Digg_Cascade_Dictionaries.py` to generate the pickle file with the dictionary of subgraphs before running any files related to simulating on the Digg network.
 
 ## Usage
 
